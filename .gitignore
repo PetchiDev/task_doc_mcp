@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/
+.env
+*.log
+credentials/
+token.json
+oauth-credentials.json

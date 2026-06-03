@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "doc-mcp": {
+      "command": "node",
+      "args": ["C:\\Users\\petchiappan.p\\Doc_mcp\\dist\\index.js"],
+      "env": {
+        "DOC_MCP_DATA_DIR": "C:\\Users\\petchiappan.p\\Doc_mcp\\data",
+        "DOC_MCP_USER": "petchiappan",
+        "DOC_MCP_PROJECT": "Doc_mcp",
+        "DEFAULT_TZ": "Asia/Kolkata",
+        "GOOGLE_APPLICATION_CREDENTIALS": "C:\\Users\\petchiappan.p\\Doc_mcp\\credentials\\service-account.json",
+        "GOOGLE_SHARE_EMAIL": "you@example.com",
+        "OPENAI_API_KEY": ""
+      }
+    }
+  }
+}

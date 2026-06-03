@@ -1,0 +1,40 @@
+{
+  "name": "doc-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that logs IDE prompt/response pairs and syncs to Google Docs with daily recaps",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "doc-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "verify": "node --env-file=.env ./node_modules/tsx/dist/cli.mjs scripts/verify-setup.ts",
+    "sync-latest": "node --env-file=.env ./node_modules/tsx/dist/cli.mjs scripts/sync-latest.ts",
+    "flush-doc": "node --env-file=.env ./node_modules/tsx/dist/cli.mjs scripts/flush-doc.ts",
+    "hook-log": "node dist/hook-log.js",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": ["mcp", "google-docs", "cursor"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "googleapis": "^144.0.0",
+    "luxon": "^3.5.0",
+    "node-cron": "^3.0.3",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/luxon": "^3.4.2",
+    "@types/node": "^22.10.5",
+    "@types/node-cron": "^3.0.11",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
